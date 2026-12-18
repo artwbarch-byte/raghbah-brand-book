@@ -1,0 +1,22 @@
+{
+  "brand": "Raghbah | رغبة",
+  "status": "proposed",
+  "color": {
+    "wine-deep": "#4A0F1A",
+    "wine": "#6B1E2B",
+    "limestone": "#EFE8DD",
+    "ivory": "#F4EBE1",
+    "sand": "#B89C86",
+    "walnut": "#7A5A48",
+    "cocoa": "#3E2A22",
+    "bronze": "#B08D57",
+    "bronze-dark": "#6E5432"
+  },
+  "signature": "Wine, with one bronze light.",
+  "type": {
+    "display": "Thmanyah Serif Display",
+    "text": "Thmanyah Serif Text",
+    "ui": "Thmanyah Sans",
+    "note": "Fonts are not included: download them from font.thmanyah.com under their license."
+  }
+}
