@@ -2,16 +2,12 @@
   "brand": "Raghbah | رغبة",
   "status": "proposed",
   "color": {
-    "wine-deep": "#3B0A14",
-    "wine": "#561522",
     "burgundy": "#6F2A2C",
     "limestone": "#EFE8DD",
-    "ivory": "#F4EBE1",
     "walnut": "#7A5A48",
-    "cocoa": "#3E2A22",
     "bronze": "#B08D57"
   },
-  "signature": "Wine, with one bronze light.",
+  "signature": "Burgundy, with one bronze light.",
   "type": {
     "display": "Thmanyah Serif Display",
     "text": "Thmanyah Serif Text",
